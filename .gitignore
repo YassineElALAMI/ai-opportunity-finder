@@ -1,0 +1,12 @@
+.venv/
+.test_deps/
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+.npm-logs/
+.npm-cache-path
+*.local

@@ -1,0 +1,76 @@
+{
+  "preferred": [
+    "Morocco",
+    "France",
+    "Germany",
+    "Canada",
+    "Netherlands",
+    "Belgium",
+    "Switzerland",
+    "Luxembourg",
+    "United Kingdom",
+    "Ireland",
+    "Sweden",
+    "Norway",
+    "Denmark",
+    "Finland",
+    "Austria",
+    "Spain",
+    "Qatar",
+    "United Arab Emirates",
+    "United States",
+    "Saudi Arabia"
+  ],
+  "aliases": {
+    "Morocco": [
+      "Maroc",
+      "Casablanca",
+      "Rabat",
+      "Fès",
+      "Tangier",
+      "Marrakech",
+      "Benguerir"
+    ],
+    "United States": [
+      "USA",
+      "U.S.",
+      "US",
+      "California",
+      "San Francisco",
+      "New York",
+      "Seattle"
+    ],
+    "United Kingdom": [
+      "UK",
+      "London"
+    ],
+    "France": [
+      "Paris",
+      "Lyon"
+    ],
+    "Germany": [
+      "Deutschland",
+      "Berlin",
+      "Munich",
+      "Paderborn"
+    ],
+    "Switzerland": [
+      "Geneva",
+      "Genève",
+      "Zurich"
+    ],
+    "Netherlands": [
+      "Amsterdam"
+    ],
+    "Canada": [
+      "Toronto",
+      "Montréal",
+      "Vancouver"
+    ],
+    "United Arab Emirates": [
+      "UAE",
+      "Dubai",
+      "Abu Dhabi"
+    ]
+  }
+}

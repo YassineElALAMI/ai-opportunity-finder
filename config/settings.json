@@ -1,0 +1,17 @@
+{
+  "timeout_seconds": 16,
+  "workers": 3,
+  "absence_runs": 3,
+  "robots_user_agent": "OpportunityFinder",
+  "weights": {
+    "title": 18,
+    "description": 4,
+    "junior": 9,
+    "funded_phd": 14,
+    "worldwide": 12,
+    "sponsorship": 8,
+    "relocation": 5,
+    "preferred_country": 6,
+    "recent": 7
+  }
+}

@@ -1,0 +1,61 @@
+name: Update opportunities
+on:
+  schedule:
+    - cron: '23 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: opportunity-data
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python -m playwright install --with-deps chromium
+      - run: python -m unittest discover -s tests -v
+      - name: Collect
+        id: collection
+        run: |
+          code=0
+          python -m scraper.main || code=$?
+          if [ "$code" -eq 2 ]; then
+            echo "::warning::Every selected source failed. Existing listings were preserved."
+            echo "all_failed=true" >> "$GITHUB_OUTPUT"
+          elif [ "$code" -ne 0 ]; then
+            exit "$code"
+          fi
+      - run: python -m scraper.main --validate-config --validate-data
+      - name: Commit only changed data
+        id: commit
+        run: |
+          git add public/data
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update opportunity listings and source health'
+          git pull --rebase
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+      - name: Trigger configured static hosting builds
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          NETLIFY_BUILD_HOOK: ${{ secrets.NETLIFY_BUILD_HOOK }}
+          VERCEL_DEPLOY_HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+          CLOUDFLARE_DEPLOY_HOOK: ${{ secrets.CLOUDFLARE_DEPLOY_HOOK }}
+        run: |
+          for hook in "$NETLIFY_BUILD_HOOK" "$VERCEL_DEPLOY_HOOK" "$CLOUDFLARE_DEPLOY_HOOK"; do
+            if [ -n "$hook" ]; then curl --silent --show-error --fail --max-time 30 -X POST "$hook" > /dev/null; fi
+          done
+      - name: Surface total outage in the workflow result
+        if: steps.collection.outputs.all_failed == 'true'
+        run: exit 1

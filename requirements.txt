@@ -1,0 +1,8 @@
+requests>=2.32,<3
+beautifulsoup4>=4.12,<5
+lxml>=5,<7
+playwright>=1.51,<2
+feedparser>=6.0,<7
+tenacity>=9,<10
+protego>=0.4,<1
+langdetect==1.0.9

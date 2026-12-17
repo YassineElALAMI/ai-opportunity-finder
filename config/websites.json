@@ -1,0 +1,1588 @@
+[
+  {
+    "id": "european-commission",
+    "name": "European Commission",
+    "homepage": "https://commission.europa.eu/index_en",
+    "search_url": "https://commission.europa.eu/index_en",
+    "collection_url": null,
+    "type": "jobs",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "eu-careers",
+    "name": "EU Careers",
+    "homepage": "https://eu-careers.europa.eu/",
+    "search_url": "https://eu-careers.europa.eu/",
+    "collection_url": null,
+    "type": "jobs",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "euraxess",
+    "name": "EURAXESS",
+    "homepage": "https://euraxess.ec.europa.eu/jobs",
+    "search_url": "https://euraxess.ec.europa.eu/jobs/search",
+    "collection_url": null,
+    "type": "jobs",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "eures",
+    "name": "EURES",
+    "homepage": "https://eures.europa.eu/",
+    "search_url": "https://eures.europa.eu/",
+    "collection_url": null,
+    "type": "jobs",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "united-nations-careers",
+    "name": "United Nations Careers",
+    "homepage": "https://careers.un.org/",
+    "search_url": "https://careers.un.org/",
+    "collection_url": null,
+    "type": "jobs",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "undp-jobs",
+    "name": "UNDP Jobs",
+    "homepage": "https://jobs.undp.org/",
+    "search_url": "https://jobs.undp.org/",
+    "collection_url": null,
+    "type": "jobs",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "unesco-careers",
+    "name": "UNESCO Careers",
+    "homepage": "https://careers.unesco.org/",
+    "search_url": "https://careers.unesco.org/",
+    "collection_url": null,
+    "type": "jobs",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "world-bank-careers",
+    "name": "World Bank Careers",
+    "homepage": "https://www.worldbank.org/en/about/careers",
+    "search_url": "https://www.worldbank.org/en/about/careers",
+    "collection_url": null,
+    "type": "jobs",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "oecd-careers",
+    "name": "OECD Careers",
+    "homepage": "https://www.oecd.org/",
+    "search_url": "https://www.oecd.org/",
+    "collection_url": null,
+    "type": "jobs",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "cern",
+    "name": "CERN Careers",
+    "homepage": "https://careers.cern/",
+    "search_url": "https://careers.cern/jobs/",
+    "collection_url": "https://api.smartrecruiters.com/v1/companies/CERN/postings",
+    "type": "jobs",
+    "country": null,
+    "method": "smartrecruiters",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 6,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Manual search: SmartRecruiters API is disallowed by robots.txt."
+  },
+  {
+    "id": "daad-phdgermany",
+    "name": "DAAD PhDGermany",
+    "homepage": "https://www.daad.de/en/studying-in-germany/phd-studies-research/phd-germany/",
+    "search_url": "https://www.daad.de/en/studying-in-germany/phd-studies-research/phd-germany/",
+    "collection_url": null,
+    "type": "academic",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "academic-positions",
+    "name": "Academic Positions",
+    "homepage": "https://academicpositions.com/",
+    "search_url": "https://academicpositions.com/",
+    "collection_url": null,
+    "type": "academic",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "findaphd",
+    "name": "FindAPhD",
+    "homepage": "https://www.findaphd.com/",
+    "search_url": "https://www.findaphd.com/",
+    "collection_url": null,
+    "type": "academic",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "findapostdoc",
+    "name": "FindAPostDoc",
+    "homepage": "https://www.findapostdoc.com/",
+    "search_url": "https://www.findapostdoc.com/",
+    "collection_url": null,
+    "type": "academic",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "jobs-ac-uk",
+    "name": "Jobs.ac.uk",
+    "homepage": "https://www.jobs.ac.uk/",
+    "search_url": "https://www.jobs.ac.uk/",
+    "collection_url": null,
+    "type": "academic",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "academictransfer",
+    "name": "AcademicTransfer",
+    "homepage": "https://www.academictransfer.com/",
+    "search_url": "https://www.academictransfer.com/",
+    "collection_url": null,
+    "type": "academic",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "abg",
+    "name": "ABG",
+    "homepage": "https://www.abg.asso.fr/",
+    "search_url": "https://www.abg.asso.fr/",
+    "collection_url": null,
+    "type": "academic",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "campus-france",
+    "name": "Campus France",
+    "homepage": "https://www.campusfrance.org/",
+    "search_url": "https://www.campusfrance.org/",
+    "collection_url": null,
+    "type": "academic",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "cnrs",
+    "name": "CNRS",
+    "homepage": "https://emploi.cnrs.fr/",
+    "search_url": "https://emploi.cnrs.fr/Offres.aspx",
+    "collection_url": null,
+    "type": "academic",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "inria",
+    "name": "Inria",
+    "homepage": "https://jobs.inria.fr/",
+    "search_url": "https://jobs.inria.fr/",
+    "collection_url": null,
+    "type": "academic",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "max-planck-society",
+    "name": "Max Planck Society",
+    "homepage": "https://www.mpg.de/jobboard",
+    "search_url": "https://www.mpg.de/jobboard",
+    "collection_url": null,
+    "type": "academic",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "fraunhofer",
+    "name": "Fraunhofer",
+    "homepage": "https://www.fraunhofer.de/",
+    "search_url": "https://www.fraunhofer.de/",
+    "collection_url": null,
+    "type": "academic",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "helmholtz",
+    "name": "Helmholtz",
+    "homepage": "https://www.helmholtz.de/",
+    "search_url": "https://www.helmholtz.de/",
+    "collection_url": null,
+    "type": "academic",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "nature-careers",
+    "name": "Nature Careers",
+    "homepage": "https://www.nature.com/naturecareers/",
+    "search_url": "https://www.nature.com/naturecareers/",
+    "collection_url": null,
+    "type": "academic",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "scholarshipdb",
+    "name": "ScholarshipDB",
+    "homepage": "https://scholarshipdb.net/",
+    "search_url": "https://scholarshipdb.net/",
+    "collection_url": null,
+    "type": "academic",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "european-molecular-biology-laboratory",
+    "name": "European Molecular Biology Laboratory",
+    "homepage": "https://www.embl.org/jobs/",
+    "search_url": "https://www.embl.org/jobs/",
+    "collection_url": null,
+    "type": "academic",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "rekrute",
+    "name": "ReKrute",
+    "homepage": "https://www.rekrute.com/",
+    "search_url": "https://www.rekrute.com/offres-emploi.html",
+    "collection_url": null,
+    "type": "jobs",
+    "country": "Morocco",
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "emploi-ma",
+    "name": "Emploi.ma",
+    "homepage": "https://www.emploi.ma/",
+    "search_url": "https://www.emploi.ma/recherche-jobs-maroc",
+    "collection_url": null,
+    "type": "jobs",
+    "country": "Morocco",
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "indeed-morocco",
+    "name": "Indeed Morocco",
+    "homepage": "https://ma.indeed.com/",
+    "search_url": "https://ma.indeed.com/",
+    "collection_url": null,
+    "type": "jobs",
+    "country": "Morocco",
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "anapec",
+    "name": "ANAPEC",
+    "homepage": "https://www.anapec.org/",
+    "search_url": "https://www.anapec.org/",
+    "collection_url": null,
+    "type": "jobs",
+    "country": "Morocco",
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "emploi-public",
+    "name": "Emploi Public",
+    "homepage": "https://www.emploi-public.ma/",
+    "search_url": "https://www.emploi-public.ma/",
+    "collection_url": null,
+    "type": "jobs",
+    "country": "Morocco",
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "linkedin-jobs",
+    "name": "LinkedIn Jobs",
+    "homepage": "https://www.linkedin.com/jobs/",
+    "search_url": "https://www.linkedin.com/jobs/search/",
+    "collection_url": null,
+    "type": "jobs",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "ocp-group",
+    "name": "OCP Group",
+    "homepage": "https://www.ocpgroup.ma/",
+    "search_url": "https://careers.ocpgroup.ma/",
+    "collection_url": null,
+    "type": "jobs",
+    "country": "Morocco",
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "um6p",
+    "name": "UM6P",
+    "homepage": "https://www.um6p.ma/",
+    "search_url": "https://careers.um6p.ma/",
+    "collection_url": null,
+    "type": "jobs",
+    "country": "Morocco",
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "oracle-careers",
+    "name": "Oracle Careers",
+    "homepage": "https://careers.oracle.com/",
+    "search_url": "https://careers.oracle.com/",
+    "collection_url": null,
+    "type": "jobs",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "capgemini",
+    "name": "Capgemini",
+    "homepage": "https://www.capgemini.com/",
+    "search_url": "https://careers.capgemini.com/search/?q=&locationsearch=Morocco",
+    "collection_url": null,
+    "type": "jobs",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "cgi",
+    "name": "CGI",
+    "homepage": "https://www.cgi.com/",
+    "search_url": "https://www.cgi.com/",
+    "collection_url": null,
+    "type": "jobs",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "orange",
+    "name": "Orange",
+    "homepage": "https://orange.jobs/",
+    "search_url": "https://orange.jobs/",
+    "collection_url": null,
+    "type": "jobs",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "remote-ok",
+    "name": "Remote OK",
+    "homepage": "https://remoteok.com/",
+    "search_url": "https://remoteok.com/",
+    "collection_url": null,
+    "type": "remote",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "we-work-remotely",
+    "name": "We Work Remotely",
+    "homepage": "https://weworkremotely.com/",
+    "search_url": "https://weworkremotely.com/",
+    "collection_url": null,
+    "type": "remote",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "remotive",
+    "name": "Remotive",
+    "homepage": "https://remotive.com/",
+    "search_url": "https://remotive.com/remote-jobs",
+    "collection_url": "https://remotive.com/api/remote-jobs",
+    "type": "remote",
+    "country": null,
+    "method": "json",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Manual search: API path is disallowed by robots.txt.",
+    "items_path": "jobs",
+    "fields": {
+      "title": "title",
+      "url": "url",
+      "origin_id": "id",
+      "organization": "company_name",
+      "location": "candidate_required_location",
+      "description": "description",
+      "published": "publication_date",
+      "salary": "salary"
+    }
+  },
+  {
+    "id": "himalayas",
+    "name": "Himalayas",
+    "homepage": "https://himalayas.app/",
+    "search_url": "https://himalayas.app/jobs",
+    "collection_url": "https://himalayas.app/jobs/api",
+    "type": "remote",
+    "country": null,
+    "method": "json",
+    "enabled": true,
+    "pagination": {
+      "max_pages": 20,
+      "page_size": 20
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Public JSON inspected. Use the individual Himalayas posting for attribution. Scheduled collection pending."
+  },
+  {
+    "id": "wellfound",
+    "name": "Wellfound",
+    "homepage": "https://wellfound.com/",
+    "search_url": "https://wellfound.com/",
+    "collection_url": null,
+    "type": "remote",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "remote-co",
+    "name": "Remote.co",
+    "homepage": "https://remote.co/",
+    "search_url": "https://remote.co/",
+    "collection_url": null,
+    "type": "remote",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "flexjobs",
+    "name": "FlexJobs",
+    "homepage": "https://www.flexjobs.com/",
+    "search_url": "https://www.flexjobs.com/",
+    "collection_url": null,
+    "type": "remote",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "arc",
+    "name": "Arc",
+    "homepage": "https://arc.dev/",
+    "search_url": "https://arc.dev/",
+    "collection_url": null,
+    "type": "remote",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "working-nomads",
+    "name": "Working Nomads",
+    "homepage": "https://www.workingnomads.com/",
+    "search_url": "https://www.workingnomads.com/",
+    "collection_url": null,
+    "type": "remote",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "jobspresso",
+    "name": "Jobspresso",
+    "homepage": "https://jobspresso.co/",
+    "search_url": "https://jobspresso.co/",
+    "collection_url": null,
+    "type": "remote",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "justremote",
+    "name": "JustRemote",
+    "homepage": "https://justremote.co/",
+    "search_url": "https://justremote.co/",
+    "collection_url": null,
+    "type": "remote",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "indeed",
+    "name": "Indeed",
+    "homepage": "https://www.indeed.com/",
+    "search_url": "https://www.indeed.com/jobs",
+    "collection_url": null,
+    "type": "jobs",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "glassdoor",
+    "name": "Glassdoor",
+    "homepage": "https://www.glassdoor.com/",
+    "search_url": "https://www.glassdoor.com/",
+    "collection_url": null,
+    "type": "jobs",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "welcome-to-the-jungle",
+    "name": "Welcome to the Jungle",
+    "homepage": "https://www.welcometothejungle.com/",
+    "search_url": "https://www.welcometothejungle.com/",
+    "collection_url": null,
+    "type": "jobs",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "france-travail",
+    "name": "France Travail",
+    "homepage": "https://www.francetravail.fr/",
+    "search_url": "https://www.francetravail.fr/",
+    "collection_url": null,
+    "type": "jobs",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "apec",
+    "name": "APEC",
+    "homepage": "https://www.apec.fr/",
+    "search_url": "https://www.apec.fr/",
+    "collection_url": null,
+    "type": "jobs",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "make-it-in-germany",
+    "name": "Make it in Germany",
+    "homepage": "https://www.make-it-in-germany.com/",
+    "search_url": "https://www.make-it-in-germany.com/",
+    "collection_url": null,
+    "type": "jobs",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "german-federal-employment-agency",
+    "name": "German Federal Employment Agency",
+    "homepage": "https://www.arbeitsagentur.de/",
+    "search_url": "https://www.arbeitsagentur.de/",
+    "collection_url": null,
+    "type": "jobs",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "stepstone",
+    "name": "StepStone",
+    "homepage": "https://www.stepstone.de/",
+    "search_url": "https://www.stepstone.de/",
+    "collection_url": null,
+    "type": "jobs",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "job-bank-canada",
+    "name": "Job Bank Canada",
+    "homepage": "https://www.jobbank.gc.ca/",
+    "search_url": "https://www.jobbank.gc.ca/",
+    "collection_url": null,
+    "type": "jobs",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "gulftalent",
+    "name": "GulfTalent",
+    "homepage": "https://www.gulftalent.com/",
+    "search_url": "https://www.gulftalent.com/",
+    "collection_url": null,
+    "type": "jobs",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "bayt",
+    "name": "Bayt",
+    "homepage": "https://www.bayt.com/",
+    "search_url": "https://www.bayt.com/",
+    "collection_url": null,
+    "type": "jobs",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "naukrigulf",
+    "name": "Naukrigulf",
+    "homepage": "https://www.naukrigulf.com/",
+    "search_url": "https://www.naukrigulf.com/",
+    "collection_url": null,
+    "type": "jobs",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "upwork",
+    "name": "Upwork",
+    "homepage": "https://www.upwork.com/",
+    "search_url": "https://www.upwork.com/freelance-jobs/",
+    "collection_url": null,
+    "type": "freelance projects",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "freelancer",
+    "name": "Freelancer",
+    "homepage": "https://www.freelancer.com/",
+    "search_url": "https://www.freelancer.com/jobs/",
+    "collection_url": null,
+    "type": "freelance projects",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "fiverr",
+    "name": "Fiverr",
+    "homepage": "https://www.fiverr.com/",
+    "search_url": "https://www.fiverr.com/",
+    "collection_url": null,
+    "type": "freelance services",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Service marketplace or talent network."
+  },
+  {
+    "id": "malt",
+    "name": "Malt",
+    "homepage": "https://www.malt.fr/",
+    "search_url": "https://www.malt.fr/",
+    "collection_url": null,
+    "type": "freelance services",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Service marketplace or talent network."
+  },
+  {
+    "id": "contra",
+    "name": "Contra",
+    "homepage": "https://contra.com/",
+    "search_url": "https://contra.com/",
+    "collection_url": null,
+    "type": "freelance projects",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "toptal",
+    "name": "Toptal",
+    "homepage": "https://www.toptal.com/",
+    "search_url": "https://www.toptal.com/",
+    "collection_url": null,
+    "type": "freelance services",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Service marketplace or talent network."
+  },
+  {
+    "id": "comeup",
+    "name": "ComeUp",
+    "homepage": "https://comeup.com/",
+    "search_url": "https://comeup.com/",
+    "collection_url": null,
+    "type": "freelance services",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Service marketplace or talent network."
+  },
+  {
+    "id": "mostaql",
+    "name": "Mostaql",
+    "homepage": "https://mostaql.com/",
+    "search_url": "https://mostaql.com/",
+    "collection_url": null,
+    "type": "freelance projects",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "khamsat",
+    "name": "Khamsat",
+    "homepage": "https://khamsat.com/",
+    "search_url": "https://khamsat.com/",
+    "collection_url": null,
+    "type": "freelance services",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Service marketplace or talent network."
+  },
+  {
+    "id": "peopleperhour",
+    "name": "PeoplePerHour",
+    "homepage": "https://www.peopleperhour.com/",
+    "search_url": "https://www.peopleperhour.com/",
+    "collection_url": null,
+    "type": "freelance projects",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "hugging-face",
+    "name": "Hugging Face",
+    "homepage": "https://huggingface.co/",
+    "search_url": "https://apply.workable.com/huggingface",
+    "collection_url": null,
+    "type": "jobs",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Official vacancies are on Workable. Use its public search page."
+  },
+  {
+    "id": "openai",
+    "name": "OpenAI",
+    "homepage": "https://openai.com/careers/",
+    "search_url": "https://openai.com/careers/search/",
+    "collection_url": "https://api.ashbyhq.com/posting-api/job-board/openai?includeCompensation=true",
+    "type": "jobs",
+    "country": null,
+    "method": "ashby",
+    "enabled": true,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Official careers page links to Ashby. Scheduled collection pending."
+  },
+  {
+    "id": "anthropic",
+    "name": "Anthropic",
+    "homepage": "https://www.anthropic.com/careers",
+    "search_url": "https://job-boards.greenhouse.io/anthropic",
+    "collection_url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs?content=true",
+    "type": "jobs",
+    "country": null,
+    "method": "greenhouse",
+    "enabled": true,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Employer postings verified on Greenhouse. Scheduled collection pending."
+  },
+  {
+    "id": "mistral-ai",
+    "name": "Mistral AI",
+    "homepage": "https://mistral.ai/",
+    "search_url": "https://mistral.ai/careers/",
+    "collection_url": "https://api.ashbyhq.com/posting-api/job-board/mistral.ai?includeCompensation=true",
+    "type": "jobs",
+    "country": null,
+    "method": "ashby",
+    "enabled": true,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Public Ashby JSON inspected. Scheduled collection pending."
+  },
+  {
+    "id": "google-careers",
+    "name": "Google Careers",
+    "homepage": "https://www.google.com/about/careers/applications/",
+    "search_url": "https://www.google.com/about/careers/applications/",
+    "collection_url": null,
+    "type": "jobs",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "google-deepmind",
+    "name": "Google DeepMind",
+    "homepage": "https://deepmind.google/",
+    "search_url": "https://deepmind.google/",
+    "collection_url": null,
+    "type": "jobs",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "microsoft-careers",
+    "name": "Microsoft Careers",
+    "homepage": "https://careers.microsoft.com/",
+    "search_url": "https://careers.microsoft.com/",
+    "collection_url": null,
+    "type": "jobs",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "nvidia-careers",
+    "name": "NVIDIA Careers",
+    "homepage": "https://www.nvidia.com/en-us/about-nvidia/careers/",
+    "search_url": "https://www.nvidia.com/en-us/about-nvidia/careers/",
+    "collection_url": null,
+    "type": "jobs",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "amazon-jobs",
+    "name": "Amazon Jobs",
+    "homepage": "https://www.amazon.jobs/",
+    "search_url": "https://www.amazon.jobs/",
+    "collection_url": null,
+    "type": "jobs",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "ibm-careers",
+    "name": "IBM Careers",
+    "homepage": "https://www.ibm.com/careers",
+    "search_url": "https://www.ibm.com/careers",
+    "collection_url": null,
+    "type": "jobs",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "meta-careers",
+    "name": "Meta Careers",
+    "homepage": "https://www.metacareers.com/",
+    "search_url": "https://www.metacareers.com/",
+    "collection_url": null,
+    "type": "jobs",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "databricks",
+    "name": "Databricks",
+    "homepage": "https://www.databricks.com/company/careers",
+    "search_url": "https://www.databricks.com/company/careers",
+    "collection_url": null,
+    "type": "jobs",
+    "country": null,
+    "method": "manual",
+    "enabled": false,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Browse manually. No automated integration verified."
+  },
+  {
+    "id": "kth",
+    "name": "KTH Royal Institute of Technology",
+    "homepage": "https://www.kth.se/en",
+    "search_url": "https://www.kth.se/lediga-jobb/?l=en",
+    "collection_url": "https://kth.varbi.com/what:rssfeed/",
+    "type": "academic",
+    "country": "Sweden",
+    "method": "rss",
+    "enabled": true,
+    "pagination": {
+      "max_pages": 1,
+      "page_size": 25
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Official Varbi RSS subscription endpoint documented. Response and scheduled collection pending."
+  },
+  {
+    "id": "jobicy",
+    "name": "Jobicy",
+    "homepage": "https://jobicy.com/",
+    "search_url": "https://jobicy.com/jobs/",
+    "collection_url": "https://jobicy.com/api/jobs",
+    "type": "remote",
+    "country": null,
+    "method": "json",
+    "enabled": true,
+    "pagination": {
+      "max_pages": 10,
+      "page_size": 100
+    },
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Public seven-day jobs API. Links to individual Jobicy listings; source attribution required."
+  },
+  {
+    "id": "dreamjob-ma",
+    "name": "Dreamjob.ma",
+    "homepage": "https://www.dreamjob.ma/",
+    "search_url": "https://www.dreamjob.ma/",
+    "collection_url": "https://www.dreamjob.ma/feed/",
+    "type": "jobs",
+    "country": "Morocco",
+    "method": "rss",
+    "enabled": true,
+    "pagination": {"max_pages": 1, "page_size": 30},
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Public RSS feed of recent Moroccan job articles; individual article links."
+  },
+  {
+    "id": "jawb-ma",
+    "name": "Jawb.ma",
+    "homepage": "https://jawb.ma/",
+    "search_url": "https://jawb.ma/offres",
+    "collection_url": "https://jawb.ma/rss.xml",
+    "type": "jobs",
+    "country": "Morocco",
+    "method": "rss",
+    "enabled": true,
+    "pagination": {"max_pages": 1, "page_size": 50},
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Public RSS feed of 50 recent Moroccan offers; individual offer links."
+  },
+  {
+    "id": "radarak-morocco",
+    "name": "Radarak Morocco",
+    "homepage": "https://radarak.online/",
+    "search_url": "https://radarak.online/jobs/morocco/",
+    "collection_url": "https://radarak.online/feeds/morocco.xml",
+    "type": "jobs",
+    "country": null,
+    "method": "rss",
+    "enabled": true,
+    "pagination": {"max_pages": 1, "page_size": 40},
+    "rate_limit_seconds": 1,
+    "selectors": {},
+    "coverage": "Morocco tech RSS; only direct individual listing pages are collected."
+  }
+]

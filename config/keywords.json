@@ -1,0 +1,243 @@
+{
+  "Artificial Intelligence": {
+    "enabled": true,
+    "terms": [
+      "Artificial Intelligence",
+      "AI Engineer",
+      "Applied AI",
+      "AI Developer",
+      "AI Researcher",
+      "AI Research Engineer",
+      "AI Automation",
+      "AI Agent",
+      "Agentic AI",
+      "Generative AI",
+      "GenAI",
+      "AI Scientist",
+      "AI Architect",
+      "AI Product Engineer",
+      "AI Infrastructure",
+      "Agentic Systems",
+      "Intelligent Agents",
+      "artificiell intelligens",
+      "KI Ingenieur"
+    ]
+  },
+  "Machine Learning": {
+    "enabled": true,
+    "terms": [
+      "Machine Learning",
+      "ML Engineer",
+      "Machine Learning Engineer",
+      "Applied Machine Learning",
+      "MLOps",
+      "Predictive Modeling",
+      "Federated Learning",
+      "Supervised Learning",
+      "Unsupervised Learning",
+      "maskininlärning",
+      "Machine Learning Research",
+      "ML Researcher",
+      "ML Scientist",
+      "ML Platform",
+      "Model Training",
+      "Model Inference",
+      "Model Evaluation",
+      "Feature Engineering"
+    ]
+  },
+  "Deep Learning": {
+    "enabled": true,
+    "terms": [
+      "Deep Learning",
+      "Neural Networks",
+      "CNN",
+      "RNN",
+      "Transformers",
+      "Computer Vision",
+      "Image Processing",
+      "Object Detection",
+      "Speech Recognition",
+      "PyTorch",
+      "TensorFlow",
+      "Diffusion Models",
+      "Multimodal AI",
+      "Vision Language Model",
+      "VLM"
+    ]
+  },
+  "Large Language Models": {
+    "enabled": true,
+    "terms": [
+      "LLM",
+      "LLM Engineer",
+      "Large Language Model",
+      "RAG",
+      "Retrieval Augmented Generation",
+      "Fine-tuning",
+      "LoRA",
+      "QLoRA",
+      "Prompt Engineering",
+      "NLP",
+      "Natural Language Processing",
+      "Hugging Face",
+      "LangChain",
+      "LangGraph",
+      "AI Chatbot",
+      "Vector Database",
+      "LLMOps",
+      "Foundation Models",
+      "Language Models",
+      "Retrieval-Augmented Generation",
+      "Embeddings",
+      "Semantic Search",
+      "Vector Search",
+      "AI Agents",
+      "Tool Calling",
+      "Model Serving",
+      "Inference Optimization"
+    ]
+  },
+  "Reinforcement Learning": {
+    "enabled": true,
+    "terms": [
+      "Reinforcement Learning",
+      "Deep Reinforcement Learning",
+      "RL Engineer",
+      "RL",
+      "RL Researcher",
+      "Policy Optimization",
+      "Reward Modeling",
+      "Robotics Learning",
+      "Multi-Agent Reinforcement Learning",
+      "Autonomous Systems",
+      "Intelligent Systems"
+    ]
+  },
+  "Data Science and Big Data": {
+    "enabled": true,
+    "terms": [
+      "Data Scientist",
+      "Data Science",
+      "Data Analyst",
+      "Data Analytics",
+      "Data Engineer",
+      "Big Data",
+      "Apache Spark",
+      "Hadoop",
+      "Business Intelligence",
+      "Power BI",
+      "Data Mining",
+      "ETL",
+      "Data Engineering",
+      "Data Platform",
+      "Data Warehouse",
+      "Data Lake",
+      "Lakehouse",
+      "Apache Kafka",
+      "Apache Flink",
+      "Databricks",
+      "Snowflake",
+      "Analytics Engineer",
+      "Data Architect"
+    ]
+  },
+  "Software Development": {
+    "enabled": true,
+    "terms": [
+      "Python Developer",
+      "Python Backend Developer",
+      "Backend Engineer",
+      "Full Stack Developer",
+      "AI Full Stack Developer",
+      "Software Engineer",
+      "Software Developer",
+      "Automation Engineer",
+      "API Developer",
+      "FastAPI",
+      "React Developer",
+      "Backend Developer",
+      "Full Stack Engineer",
+      "Python Engineer",
+      "Platform Engineer",
+      "Cloud Engineer",
+      "DevOps Engineer",
+      "Site Reliability Engineer",
+      "SRE",
+      "Kubernetes"
+    ]
+  },
+  "Additional fields": {
+    "enabled": true,
+    "terms": [
+      "Edge AI",
+      "TinyML",
+      "Internet of Things",
+      "Smart Systems",
+      "Robotics",
+      "Cloud Computing",
+      "Research and Development",
+      "Software Resilience"
+    ]
+  },
+  "Academic opportunities": {
+    "enabled": true,
+    "terms": [
+      "PhD",
+      "Doctoral Researcher",
+      "Doctoral Candidate",
+      "Research Assistant",
+      "Graduate Research Assistant",
+      "Research Engineer",
+      "Research Associate",
+      "Funded PhD",
+      "PhD Scholarship",
+      "Doctoral Fellowship",
+      "Doctoral Studentship",
+      "Marie Curie",
+      "MSCA",
+      "CIFRE",
+      "Wissenschaftlicher Mitarbeiter"
+    ]
+  },
+  "Professional eligibility keywords": {
+    "enabled": true,
+    "terms": [
+      "Junior",
+      "Entry Level",
+      "Graduate",
+      "Remote",
+      "Worldwide Remote",
+      "Visa Sponsorship",
+      "Relocation Assistance",
+      "International Applicants"
+    ]
+  },
+  "Multilingual support": {
+    "enabled": true,
+    "terms": [
+      "Intelligence artificielle",
+      "Apprentissage automatique",
+      "Ingénieur IA",
+      "Ingénieur Data",
+      "Ingénieur DevOps",
+      "Ingénieur logiciel",
+      "Ingénieur informatique",
+      "Développeur Data",
+      "Développeur Fullstack",
+      "Développeur logiciel",
+      "Data IA",
+      "Cybersécurité",
+      "Informatique",
+      "Développeur Python",
+      "Doctorat",
+      "Doctorant",
+      "Thèse financée",
+      "Chercheur",
+      "Künstliche Intelligenz",
+      "Maschinelles Lernen",
+      "Doktorand",
+      "Wissenschaftlicher Mitarbeiter"
+    ]
+  }
+}
