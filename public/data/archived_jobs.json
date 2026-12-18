@@ -1485,6 +1485,43 @@
     "archive_reason": "source_disabled"
   },
   {
+    "id": "3adfe40269a7ac335274d045",
+    "title": "AI Deployment Strategist - USA",
+    "organization": "Mistral AI",
+    "original_url": "https://jobs.ashbyhq.com/mistral.ai/22fee4f2-f6c9-4516-a0cd-92d6aeb21a52",
+    "source_id": "mistral-ai",
+    "source_name": "Mistral AI",
+    "source_url": "https://mistral.ai/",
+    "country": "United States",
+    "location": "Palo Alto · New York · San Francisco",
+    "opportunity_type": "job",
+    "categories": [
+      "Artificial Intelligence"
+    ],
+    "matched_keywords": [
+      "Applied AI"
+    ],
+    "description_snippet": "Support applied AI deployments with clients. The employer lists a hybrid workplace and US office locations.",
+    "published_at": "2026-07-10",
+    "deadline": null,
+    "first_seen_at": "2026-12-09T19:37:06.951488+00:00",
+    "last_seen_at": "2026-12-09T19:37:06.951488+00:00",
+    "remote": false,
+    "remote_eligibility": null,
+    "visa_sponsorship": null,
+    "relocation_assistance": null,
+    "experience_level": null,
+    "funding_status": null,
+    "salary": null,
+    "currency": null,
+    "relevance_score": 10,
+    "status": "expired",
+    "discovery_method": "verified_posting",
+    "misses": 3,
+    "archived_at": "2026-12-18T05:40:47.723500+00:00",
+    "archive_reason": "repeated_absence"
+  },
+  {
     "id": "25c77721c00d80435fb94c49",
     "title": "Doktorand inom maskininlärning för cancergenomik",
     "organization": "KTH Royal Institute of Technology",
