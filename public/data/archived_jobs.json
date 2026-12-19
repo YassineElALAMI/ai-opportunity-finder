@@ -897,6 +897,43 @@
     "archive_reason": "repeated_absence"
   },
   {
+    "id": "811a28192475821c63b5580f",
+    "title": "Senior Counsel, Commercial (Infrastructure)",
+    "organization": "OpenAI",
+    "original_url": "https://jobs.ashbyhq.com/openai/01a6da0a-ae9c-43c2-8134-56109ea3d439",
+    "source_id": "openai",
+    "source_name": "OpenAI",
+    "source_url": "https://openai.com/careers/",
+    "country": "United States",
+    "location": "San Francisco",
+    "opportunity_type": "job",
+    "categories": [
+      "Artificial Intelligence"
+    ],
+    "matched_keywords": [
+      "AI Infrastructure",
+      "Artificial Intelligence"
+    ],
+    "description_snippet": "About the Team OpenAI’s Legal team plays a crucial role in advancing our mission by tackling innovative and fundamental legal issues in AI. The team includes professionals from diverse legal fields—technology, AI, infrastructure, privacy, IP, corpora",
+    "published_at": "2026-11-16",
+    "deadline": null,
+    "first_seen_at": "2026-12-17T15:55:25.597251+00:00",
+    "last_seen_at": "2026-12-18T13:07:11.794903+00:00",
+    "remote": false,
+    "remote_eligibility": null,
+    "visa_sponsorship": null,
+    "relocation_assistance": null,
+    "experience_level": "senior",
+    "funding_status": null,
+    "salary": "$330K – $366K • Offers Equity",
+    "currency": null,
+    "relevance_score": 14,
+    "status": "expired",
+    "misses": 3,
+    "archived_at": "2026-12-19T12:36:37.555486+00:00",
+    "archive_reason": "repeated_absence"
+  },
+  {
     "id": "79231cb9e4934c97cfaf76bf",
     "title": "Software Engineer, Backend",
     "organization": "Mistral AI",
@@ -1316,6 +1353,42 @@
     "archive_reason": "unsupported_language"
   },
   {
+    "id": "495935da7e31f0bbf80df0c3",
+    "title": "AI Support Engineer - San Francisco (Weekend Shift)",
+    "organization": "OpenAI",
+    "original_url": "https://jobs.ashbyhq.com/openai/99f823a1-66ec-44bd-ba30-d3645aa49d74",
+    "source_id": "openai",
+    "source_name": "OpenAI",
+    "source_url": "https://openai.com/careers/",
+    "country": "United States",
+    "location": "San Francisco",
+    "opportunity_type": "job",
+    "categories": [
+      "Artificial Intelligence"
+    ],
+    "matched_keywords": [
+      "Artificial Intelligence"
+    ],
+    "description_snippet": "About the Team OpenAI’s User Operations team shepherds our customers’ adoption of AI and ensures that our customers' product experience is nothing short of exceptional. We are building the very first post-AGI support team. We resolve complex issues, ",
+    "published_at": "2026-06-09",
+    "deadline": null,
+    "first_seen_at": "2026-12-17T15:55:25.597251+00:00",
+    "last_seen_at": "2026-12-18T13:07:11.794903+00:00",
+    "remote": null,
+    "remote_eligibility": null,
+    "visa_sponsorship": null,
+    "relocation_assistance": null,
+    "experience_level": null,
+    "funding_status": null,
+    "salary": "$180K – $260K • Offers Equity",
+    "currency": null,
+    "relevance_score": 10,
+    "status": "expired",
+    "misses": 3,
+    "archived_at": "2026-12-19T12:36:37.555486+00:00",
+    "archive_reason": "repeated_absence"
+  },
+  {
     "id": "4319e0a3654ed32d090e8c5b",
     "title": "Doktorand inom läckagemedveten verifiering av kryptografiska protokoll",
     "organization": "KTH Royal Institute of Technology",
@@ -1458,6 +1531,44 @@
     "misses": 0,
     "archived_at": "2026-12-17T16:17:36.393543+00:00",
     "archive_reason": "unsupported_language"
+  },
+  {
+    "id": "35a9323ca536b9d47b08dd3b",
+    "title": "Frontend Software Engineer, Codex App",
+    "organization": "OpenAI",
+    "original_url": "https://jobs.ashbyhq.com/openai/5f6685ad-2fba-4e60-8982-fa142b33e194",
+    "source_id": "openai",
+    "source_name": "OpenAI",
+    "source_url": "https://openai.com/careers/",
+    "country": "United States",
+    "location": "San Francisco",
+    "opportunity_type": "job",
+    "categories": [
+      "Artificial Intelligence",
+      "Software Development"
+    ],
+    "matched_keywords": [
+      "Artificial Intelligence",
+      "Software Engineer"
+    ],
+    "description_snippet": "ABOUT THE TEAM The Codex App team builds and maintains the Codex desktop app and IDE extension — the primary ways developers interact with Codex. Our goal is to make AI feel like a real software engineering teammate inside real workflows: editing cod",
+    "published_at": "2026-10-01",
+    "deadline": null,
+    "first_seen_at": "2026-12-17T15:55:25.597251+00:00",
+    "last_seen_at": "2026-12-18T13:07:11.794903+00:00",
+    "remote": null,
+    "remote_eligibility": null,
+    "visa_sponsorship": null,
+    "relocation_assistance": null,
+    "experience_level": null,
+    "funding_status": null,
+    "salary": "$230K – $385K • Offers Equity",
+    "currency": null,
+    "relevance_score": 28,
+    "status": "expired",
+    "misses": 3,
+    "archived_at": "2026-12-19T12:36:37.555486+00:00",
+    "archive_reason": "repeated_absence"
   },
   {
     "id": "336ecfb75a269f02e458a0d2",
@@ -1608,6 +1719,42 @@
     "misses": 0,
     "archived_at": "2026-12-17T16:17:36.393543+00:00",
     "archive_reason": "unsupported_language"
+  },
+  {
+    "id": "27968fd580120866ee342f65",
+    "title": "Sales Compensation Operations Analyst",
+    "organization": "OpenAI",
+    "original_url": "https://jobs.ashbyhq.com/openai/51c0c25d-fa2b-409c-aca4-5589317d8b15",
+    "source_id": "openai",
+    "source_name": "OpenAI",
+    "source_url": "https://openai.com/careers/",
+    "country": "United States",
+    "location": "US - Remote",
+    "opportunity_type": "job",
+    "categories": [
+      "Artificial Intelligence"
+    ],
+    "matched_keywords": [
+      "Artificial Intelligence"
+    ],
+    "description_snippet": "About the Team OpenAI’s Sales Compensation Operations team sits within Revenue Operations and supports a rapidly growing global go-to-market organization. We work cross-functionally with Sales, Finance, People, Legal, and Payroll to put incentive pla",
+    "published_at": "2026-12-03",
+    "deadline": null,
+    "first_seen_at": "2026-12-17T15:55:25.597251+00:00",
+    "last_seen_at": "2026-12-18T13:07:11.794903+00:00",
+    "remote": true,
+    "remote_eligibility": "unknown",
+    "visa_sponsorship": null,
+    "relocation_assistance": null,
+    "experience_level": null,
+    "funding_status": null,
+    "salary": "$113K – $125K • Offers Equity",
+    "currency": null,
+    "relevance_score": 10,
+    "status": "expired",
+    "misses": 3,
+    "archived_at": "2026-12-19T12:36:37.555486+00:00",
+    "archive_reason": "repeated_absence"
   },
   {
     "id": "1e42776a16fe90fa149f713e",
