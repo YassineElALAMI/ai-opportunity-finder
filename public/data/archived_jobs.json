@@ -1873,6 +1873,42 @@
     "archive_reason": "repeated_absence"
   },
   {
+    "id": "116e4f92e3b8aea97b5ae66f",
+    "title": "Manufacturing Quality Engineer, Data Center Equipment",
+    "organization": "OpenAI",
+    "original_url": "https://jobs.ashbyhq.com/openai/2df14230-1cb5-4727-a34e-f480303e4212",
+    "source_id": "openai",
+    "source_name": "OpenAI",
+    "source_url": "https://openai.com/careers/",
+    "country": "United States",
+    "location": "US - Remote",
+    "opportunity_type": "job",
+    "categories": [
+      "Artificial Intelligence"
+    ],
+    "matched_keywords": [
+      "Artificial Intelligence"
+    ],
+    "description_snippet": "About the Team OpenAI and its capital and technology partners are building a global network of data centers for demanding AI workloads. The Infrastructure Quality team sets and verifies quality, reliability, and performance requirements for equipment",
+    "published_at": "2026-10-30",
+    "deadline": null,
+    "first_seen_at": "2026-12-17T15:55:25.597251+00:00",
+    "last_seen_at": "2026-12-18T22:14:42.985708+00:00",
+    "remote": false,
+    "remote_eligibility": null,
+    "visa_sponsorship": null,
+    "relocation_assistance": null,
+    "experience_level": null,
+    "funding_status": null,
+    "salary": "$165K – $290K • Offers Equity",
+    "currency": null,
+    "relevance_score": 10,
+    "status": "expired",
+    "misses": 3,
+    "archived_at": "2026-12-19T21:31:35.432995+00:00",
+    "archive_reason": "repeated_absence"
+  },
+  {
     "id": "081196cc503f289dc8b89f7e",
     "title": "Doktorand (licentiat) inom förbandsteknik för träkonstruktioner",
     "organization": "KTH Royal Institute of Technology",
