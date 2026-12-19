@@ -108,6 +108,43 @@
     "archive_reason": "unsupported_language"
   },
   {
+    "id": "e9743602e4e797e61e30bcc0",
+    "title": "Applied AI Engineer, Beneficial Deployments (Clinical Development, Rare and Neglected Diseases)",
+    "organization": "Anthropic",
+    "original_url": "https://job-boards.greenhouse.io/anthropic/jobs/5445760008",
+    "source_id": "anthropic",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com/careers",
+    "country": "United Kingdom",
+    "location": "London, UK",
+    "opportunity_type": "job",
+    "categories": [
+      "Artificial Intelligence"
+    ],
+    "matched_keywords": [
+      "AI Engineer",
+      "Applied AI"
+    ],
+    "description_snippet": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers",
+    "published_at": "2026-10-06",
+    "deadline": null,
+    "first_seen_at": "2026-12-17T15:55:25.597251+00:00",
+    "last_seen_at": "2026-12-18T05:40:47.723500+00:00",
+    "remote": null,
+    "remote_eligibility": null,
+    "visa_sponsorship": null,
+    "relocation_assistance": null,
+    "experience_level": null,
+    "funding_status": null,
+    "salary": null,
+    "currency": null,
+    "relevance_score": 42,
+    "status": "expired",
+    "misses": 3,
+    "archived_at": "2026-12-19T05:30:53.866186+00:00",
+    "archive_reason": "repeated_absence"
+  },
+  {
     "id": "e4f9d8f1503e78b50dede830",
     "title": "Software Engineer, Search Infrastructure",
     "organization": "OpenAI",
@@ -857,6 +894,43 @@
     "status": "expired",
     "misses": 3,
     "archived_at": "2026-12-18T22:14:42.985708+00:00",
+    "archive_reason": "repeated_absence"
+  },
+  {
+    "id": "79231cb9e4934c97cfaf76bf",
+    "title": "Software Engineer, Backend",
+    "organization": "Mistral AI",
+    "original_url": "https://jobs.ashbyhq.com/mistral.ai/48d594e1-f953-44c5-a2ea-2ce20b9b04e4",
+    "source_id": "mistral-ai",
+    "source_name": "Mistral AI",
+    "source_url": "https://mistral.ai/",
+    "country": "France",
+    "location": "Paris",
+    "opportunity_type": "job",
+    "categories": [
+      "Software Development"
+    ],
+    "matched_keywords": [
+      "Backend Engineer",
+      "Software Engineer"
+    ],
+    "description_snippet": "ABOUT MISTRAL Mistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, ",
+    "published_at": "2026-12-14",
+    "deadline": null,
+    "first_seen_at": "2026-12-17T15:55:25.597251+00:00",
+    "last_seen_at": "2026-12-18T05:40:47.723500+00:00",
+    "remote": null,
+    "remote_eligibility": null,
+    "visa_sponsorship": null,
+    "relocation_assistance": null,
+    "experience_level": null,
+    "funding_status": null,
+    "salary": null,
+    "currency": null,
+    "relevance_score": 35,
+    "status": "expired",
+    "misses": 3,
+    "archived_at": "2026-12-19T05:30:53.866186+00:00",
     "archive_reason": "repeated_absence"
   },
   {
