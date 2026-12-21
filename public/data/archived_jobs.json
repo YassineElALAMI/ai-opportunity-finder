@@ -934,43 +934,6 @@
     "archive_reason": "repeated_absence"
   },
   {
-    "id": "79231cb9e4934c97cfaf76bf",
-    "title": "Software Engineer, Backend",
-    "organization": "Mistral AI",
-    "original_url": "https://jobs.ashbyhq.com/mistral.ai/48d594e1-f953-44c5-a2ea-2ce20b9b04e4",
-    "source_id": "mistral-ai",
-    "source_name": "Mistral AI",
-    "source_url": "https://mistral.ai/",
-    "country": "France",
-    "location": "Paris",
-    "opportunity_type": "job",
-    "categories": [
-      "Software Development"
-    ],
-    "matched_keywords": [
-      "Backend Engineer",
-      "Software Engineer"
-    ],
-    "description_snippet": "ABOUT MISTRAL Mistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, ",
-    "published_at": "2026-12-14",
-    "deadline": null,
-    "first_seen_at": "2026-12-17T15:55:25.597251+00:00",
-    "last_seen_at": "2026-12-18T05:40:47.723500+00:00",
-    "remote": null,
-    "remote_eligibility": null,
-    "visa_sponsorship": null,
-    "relocation_assistance": null,
-    "experience_level": null,
-    "funding_status": null,
-    "salary": null,
-    "currency": null,
-    "relevance_score": 35,
-    "status": "expired",
-    "misses": 3,
-    "archived_at": "2026-12-19T05:30:53.866186+00:00",
-    "archive_reason": "repeated_absence"
-  },
-  {
     "id": "74a3541dac945fc962454427",
     "title": "IP & Licensing - Intern",
     "organization": "Mistral AI",
