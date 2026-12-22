@@ -148,6 +148,80 @@
     "archive_reason": "unsupported_language"
   },
   {
+    "id": "efd992a4625bf1596af28672",
+    "title": "Head of Analyst Relations",
+    "organization": "Mistral AI",
+    "original_url": "https://jobs.ashbyhq.com/mistral.ai/fd2c564e-83b9-4371-9ea8-4d93b4c83c8b",
+    "source_id": "mistral-ai",
+    "source_name": "Mistral AI",
+    "source_url": "https://mistral.ai/",
+    "country": "United States",
+    "location": "New York",
+    "opportunity_type": "job",
+    "categories": [
+      "Artificial Intelligence"
+    ],
+    "matched_keywords": [
+      "Artificial Intelligence"
+    ],
+    "description_snippet": "ABOUT MISTRAL Mistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, ",
+    "published_at": "2026-10-18",
+    "deadline": null,
+    "first_seen_at": "2026-12-17T15:55:25.597251+00:00",
+    "last_seen_at": "2026-12-21T15:53:45.983100+00:00",
+    "remote": false,
+    "remote_eligibility": null,
+    "visa_sponsorship": null,
+    "relocation_assistance": null,
+    "experience_level": "senior",
+    "funding_status": null,
+    "salary": null,
+    "currency": null,
+    "relevance_score": 10,
+    "status": "expired",
+    "misses": 3,
+    "archived_at": "2026-12-22T23:24:04.675535+00:00",
+    "archive_reason": "repeated_absence"
+  },
+  {
+    "id": "efacafd974e26d69aa6de7f2",
+    "title": "Manufacturing Quality Engineer, Data Center Power & Cooling",
+    "organization": "Anthropic",
+    "original_url": "https://job-boards.greenhouse.io/anthropic/jobs/5397596008",
+    "source_id": "anthropic",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com/careers",
+    "country": "United States",
+    "location": "San Francisco, CA | New York City, NY",
+    "opportunity_type": "job",
+    "categories": [
+      "Data Science and Big Data",
+      "Deep Learning"
+    ],
+    "matched_keywords": [
+      "Power BI",
+      "Transformers"
+    ],
+    "description_snippet": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers",
+    "published_at": "2026-08-21",
+    "deadline": null,
+    "first_seen_at": "2026-12-17T15:55:25.597251+00:00",
+    "last_seen_at": "2026-12-21T15:53:45.983100+00:00",
+    "remote": null,
+    "remote_eligibility": null,
+    "visa_sponsorship": null,
+    "relocation_assistance": null,
+    "experience_level": null,
+    "funding_status": null,
+    "salary": null,
+    "currency": null,
+    "relevance_score": 14,
+    "status": "expired",
+    "misses": 3,
+    "archived_at": "2026-12-22T23:24:04.675535+00:00",
+    "archive_reason": "repeated_absence"
+  },
+  {
     "id": "e9743602e4e797e61e30bcc0",
     "title": "Applied AI Engineer, Beneficial Deployments (Clinical Development, Rare and Neglected Diseases)",
     "organization": "Anthropic",
@@ -261,6 +335,42 @@
     "misses": 0,
     "archived_at": "2026-12-17T16:17:36.393543+00:00",
     "archive_reason": "unsupported_language"
+  },
+  {
+    "id": "d69652658354aab5fa238a2b",
+    "title": "Engineering Manager, Distillation & Detection Platform",
+    "organization": "OpenAI",
+    "original_url": "https://jobs.ashbyhq.com/openai/6fbb72e6-1d69-4863-aaf3-3c5830e49e8a",
+    "source_id": "openai",
+    "source_name": "OpenAI",
+    "source_url": "https://openai.com/careers/",
+    "country": "United States",
+    "location": "San Francisco",
+    "opportunity_type": "job",
+    "categories": [
+      "Artificial Intelligence"
+    ],
+    "matched_keywords": [
+      "Artificial Intelligence"
+    ],
+    "description_snippet": "About the role We’re looking for an engineering manager to lead a team building software systems that detect and prevent harmful misuse of frontier AI models—before incidents occur. This is a builder’s role: you’ll lead engineers shipping production ",
+    "published_at": "2026-05-20",
+    "deadline": null,
+    "first_seen_at": "2026-12-17T15:55:25.597251+00:00",
+    "last_seen_at": "2026-12-21T15:53:45.983100+00:00",
+    "remote": null,
+    "remote_eligibility": null,
+    "visa_sponsorship": null,
+    "relocation_assistance": null,
+    "experience_level": null,
+    "funding_status": null,
+    "salary": "$400K – $445K • Offers Equity",
+    "currency": null,
+    "relevance_score": 10,
+    "status": "expired",
+    "misses": 3,
+    "archived_at": "2026-12-22T23:24:04.675535+00:00",
+    "archive_reason": "repeated_absence"
   },
   {
     "id": "d69600c423de0c82244526c2",
