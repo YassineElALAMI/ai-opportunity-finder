@@ -2791,42 +2791,5 @@
     "discovery_method": "verified_posting",
     "archived_at": "2026-12-17T16:03:13.326216+00:00",
     "archive_reason": "source_disabled"
-  },
-  {
-    "id": "28db81c6112340bac41a82e8",
-    "title": "Data Engineer Senior",
-    "organization": "Stefanini",
-    "original_url": "https://himalayas.app/companies/stefanini/jobs/data-engineer-senior?utm_source=api",
-    "source_id": "himalayas",
-    "source_name": "Himalayas",
-    "source_url": "https://himalayas.app/",
-    "country": null,
-    "location": "Argentina",
-    "opportunity_type": "job",
-    "categories": [
-      "Data Science and Big Data"
-    ],
-    "matched_keywords": [
-      "Data Engineer",
-      "Data Engineering"
-    ],
-    "description_snippet": "¡Sé parte de Stefanini ! En Stefanini somos más de 30.000 genios, conectados desde 41 países, haciendo lo que les apasiona y co-creando un futuro mejor. Requisitos: 3+ years in data engineering Teradata reading (mandatory): BTEQ and stored procedures",
-    "published_at": "2026-12-23",
-    "deadline": "2027-02-21",
-    "first_seen_at": "2026-12-23T14:09:49.190017+00:00",
-    "last_seen_at": "2026-12-23T14:09:49.190017+00:00",
-    "remote": true,
-    "remote_eligibility": "restricted",
-    "visa_sponsorship": null,
-    "relocation_assistance": null,
-    "experience_level": "senior",
-    "funding_status": null,
-    "salary": null,
-    "currency": null,
-    "relevance_score": 29,
-    "status": "expired",
-    "misses": 0,
-    "archived_at": "2026-12-23T14:09:49.190017+00:00",
-    "archive_reason": "unsupported_language"
   }
 ]
