@@ -2533,6 +2533,42 @@
     "archive_reason": "repeated_absence"
   },
   {
+    "id": "155b1df62b5f136afe584e8e",
+    "title": "Commissioning Project Lead, Data Center Delivery",
+    "organization": "OpenAI",
+    "original_url": "https://jobs.ashbyhq.com/openai/91cf75be-a3c6-4f39-9623-f72186fd8553",
+    "source_id": "openai",
+    "source_name": "OpenAI",
+    "source_url": "https://openai.com/careers/",
+    "country": "United States",
+    "location": "San Francisco",
+    "opportunity_type": "job",
+    "categories": [
+      "Artificial Intelligence"
+    ],
+    "matched_keywords": [
+      "Artificial Intelligence"
+    ],
+    "description_snippet": "About the Team OpenAI’s Industrial Compute organization is building the infrastructure required to support the next generation of frontier AI systems. Through a combination of strategic partnerships and self-built data center campuses, we are scaling",
+    "published_at": "2026-08-10",
+    "deadline": null,
+    "first_seen_at": "2026-12-17T15:55:25.597251+00:00",
+    "last_seen_at": "2026-12-24T06:29:05.839718+00:00",
+    "remote": false,
+    "remote_eligibility": null,
+    "visa_sponsorship": null,
+    "relocation_assistance": null,
+    "experience_level": "senior",
+    "funding_status": null,
+    "salary": "$226K – $285K • Offers Equity",
+    "currency": null,
+    "relevance_score": 10,
+    "status": "expired",
+    "misses": 3,
+    "archived_at": "2026-12-25T18:53:22.244632+00:00",
+    "archive_reason": "repeated_absence"
+  },
+  {
     "id": "12e498956e959d61bbe0ff5b",
     "title": "Legal Program Manager, Compute & Infrastructure",
     "organization": "Anthropic",
