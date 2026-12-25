@@ -2643,6 +2643,45 @@
     "archive_reason": "repeated_absence"
   },
   {
+    "id": "103ed3d8f51e0b8acb7288a2",
+    "title": "Brand Data Infrastructure Lead",
+    "organization": "OpenAI",
+    "original_url": "https://jobs.ashbyhq.com/openai/3ae2f8d2-b687-493e-a963-e175fdbd17b9",
+    "source_id": "openai",
+    "source_name": "OpenAI",
+    "source_url": "https://openai.com/careers/",
+    "country": "United States",
+    "location": "San Francisco",
+    "opportunity_type": "job",
+    "categories": [
+      "Artificial Intelligence",
+      "Data Science and Big Data"
+    ],
+    "matched_keywords": [
+      "Artificial Intelligence",
+      "Data Engineering",
+      "Data Science"
+    ],
+    "description_snippet": "About the Team The Growth team helps people and businesses discover, adopt, and get lasting value from ChatGPT and other OpenAI products. We partner with Brand Marketing, Product, Engineering, Data Science, Finance, and Creative to connect marketing ",
+    "published_at": "2026-11-19",
+    "deadline": null,
+    "first_seen_at": "2026-12-17T15:55:25.597251+00:00",
+    "last_seen_at": "2026-12-23T23:19:46.028524+00:00",
+    "remote": false,
+    "remote_eligibility": null,
+    "visa_sponsorship": null,
+    "relocation_assistance": null,
+    "experience_level": "senior",
+    "funding_status": null,
+    "salary": "$239K – $265K • Offers Equity",
+    "currency": null,
+    "relevance_score": 18,
+    "status": "expired",
+    "misses": 3,
+    "archived_at": "2026-12-25T06:36:32.877497+00:00",
+    "archive_reason": "repeated_absence"
+  },
+  {
     "id": "081196cc503f289dc8b89f7e",
     "title": "Doktorand (licentiat) inom förbandsteknik för träkonstruktioner",
     "organization": "KTH Royal Institute of Technology",
