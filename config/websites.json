@@ -526,36 +526,48 @@
     "name": "ANAPEC",
     "homepage": "https://www.anapec.org/",
     "search_url": "https://www.anapec.org/",
-    "collection_url": null,
+    "collection_url": "https://anapec.ma/chercheurs/offres",
     "type": "jobs",
     "country": "Morocco",
-    "method": "manual",
-    "enabled": false,
+    "method": "html",
+    "enabled": true,
     "pagination": {
       "max_pages": 1,
       "page_size": 100
     },
     "rate_limit_seconds": 1,
-    "selectors": {},
-    "coverage": "Browse manually. No automated integration verified."
+    "selectors": {
+      "card": "div.blog-card",
+      "link": "h5.box-title a",
+      "title": "h5.box-title",
+      "location": "a.author"
+    },
+    "coverage": "HTML listing of ANAPEC job offers (div.blog-card cards) on anapec.ma; robots.txt allows fetching. Detail pages link to www.anapec.org (not re-fetched)."
   },
   {
     "id": "emploi-public",
     "name": "Emploi Public",
     "homepage": "https://www.emploi-public.ma/",
     "search_url": "https://www.emploi-public.ma/",
-    "collection_url": null,
+    "collection_url": "https://www.emploi-public.ma/fr/concours-liste",
     "type": "jobs",
     "country": "Morocco",
-    "method": "manual",
-    "enabled": false,
+    "method": "html",
+    "enabled": true,
     "pagination": {
-      "max_pages": 1,
+      "max_pages": 5,
       "page_size": 100
     },
     "rate_limit_seconds": 1,
-    "selectors": {},
-    "coverage": "Browse manually. No automated integration verified."
+    "selectors": {
+      "card": "div.s-item",
+      "link": "a.card.card-scale",
+      "title": "h2.card-title",
+      "organization": "div.card-text",
+      "description": "div.card-body",
+      "next": "a:contains('Suivant')"
+    },
+    "coverage": "HTML listing of Moroccan public-sector recruitment concours (div.s-item cards); paginated via ?page=N and a 'Suivant' link; robots.txt allows fetching."
   },
   {
     "id": "linkedin-jobs",

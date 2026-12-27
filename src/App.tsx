@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import { ArrowDownToLine, ArrowUpRight, Bookmark, BriefcaseBusiness, Check, ChevronRight, Compass, Database,
-  EyeOff, Globe2, GraduationCap, LayoutDashboard, MapPin, Moon, Radio, Search, SlidersHorizontal, Sun, Zap } from 'lucide-react'
+  EyeOff, Globe2, GraduationCap, LayoutDashboard, MapPin, Menu, Radio, Search, SlidersHorizontal, X, Zap } from 'lucide-react'
 import { ageIsNew, dateLabel, download, safeLink, useStored, type Opportunity, type Source } from './data'
 
 const pages = [
@@ -23,12 +23,13 @@ type Marks = Partial<Record<Mark, boolean>>
 const defaults = {
   query: '', country: '', source: '', category: '', keyword: '', type: '', published: '', deadline: '',
   remote: false, worldwide: false, phd: false, funded: false, visa: false, junior: false, fresh: false,
-  hidden: false, sort: 'priority',
+  hidden: false, sort: 'priority', no_senior: false, no_internship: false,
 }
 type Filters = typeof defaults
 const boolFilters = [
   ['remote', 'Remote only'], ['worldwide', 'Worldwide remote'], ['phd', 'PhD only'], ['funded', 'Funded PhD'],
-  ['visa', 'Visa sponsorship'], ['junior', 'Junior roles'], ['fresh', 'New in 24 hours'], ['hidden', 'Include hidden'],
+  ['visa', 'Visa sponsorship'], ['junior', 'Junior roles'], ['no_senior', 'No senior roles'],
+  ['no_internship', 'No internships / PFE'], ['fresh', 'New in 24 hours'], ['hidden', 'Include hidden'],
 ] as const
 const types: Record<string, string> = {job: 'Job', research: 'Research', phd: 'PhD', freelance: 'Freelance', internship: 'Internship'}
 const countryPriority = ['Morocco', 'France', 'Germany', 'Canada', 'Netherlands', 'Belgium', 'Switzerland',
@@ -48,6 +49,12 @@ const sortOrder: Record<string, (a: Opportunity, b: Opportunity) => number> = {
 }
 const fold = (value: string) => value.normalize('NFD').replace(/\p{Mark}/gu, '').toLowerCase()
 const isJob = (job: Opportunity) => ['job', 'internship'].includes(job.opportunity_type)
+
+const seniorTitle = (title: string | null) => /senior|staff|principal|director|head of|lead|architect/i.test(fold(title ?? ''))
+const isPFE = (title: string | null, snippet: string | null) => {
+  const text = fold(title ?? '') + ' ' + fold(snippet ?? '')
+  return /pfe|projet de fin d.etudes|projet de fin detudes|stage|stagiaire|internship|intern\b/.test(text)
+}
 const initialPage = (): Page => pages.find(p => '#' + p.id === location.hash)?.id ?? 'dashboard'
 
 function inPage(job: Opportunity, page: Page, marks: Marks) {
@@ -75,7 +82,11 @@ function filtered(job: Opportunity, f: Filters, marks: Marks) {
     && (!f.remote || job.remote) && (!f.worldwide || job.remote_eligibility === 'worldwide')
     && (!f.phd || job.opportunity_type === 'phd')
     && (!f.funded || (job.opportunity_type === 'phd' && job.funding_status === 'funded'))
-    && (!f.visa || job.visa_sponsorship) && (!f.junior || job.experience_level === 'junior') && (!f.fresh || ageIsNew(job))
+    && (!f.visa || job.visa_sponsorship)
+    && (!f.junior || job.experience_level === 'junior' || job.experience_level === null)
+    && (!f.no_senior || (job.experience_level !== 'senior' && !seniorTitle(job.title)))
+    && (!f.no_internship || (job.opportunity_type !== 'internship' && !isPFE(job.title, job.description_snippet)))
+    && (!f.fresh || ageIsNew(job))
 }
 
 function FilterSelect({label, value, options, change}: {label: string; value: string; options: string[]; change: (value: string) => void}) {
@@ -132,7 +143,7 @@ async function getData<T>(file: string, signal: AbortSignal): Promise<T> {
 
 export default function App() {
   const [page, setPage] = useState<Page>(initialPage)
-  const [theme, setTheme] = useStored('theme', 'dark')
+  const [menuOpen, setMenuOpen] = useState(false)
   const [filters, setFilters] = useStored<Filters>('filters', defaults)
   const [marks, setMarks] = useStored<Record<string, Marks>>('marks', {})
   const [jobs, setJobs] = useState<Opportunity[]>([])
@@ -147,11 +158,18 @@ export default function App() {
   const f = {...defaults, ...filters}
 
   useEffect(() => {
-    const handleHash = () => { setPage(initialPage()); setLimit(24); window.scrollTo(0, 0) }
+    const handleHash = () => { setPage(initialPage()); setLimit(24); setMenuOpen(false); window.scrollTo(0, 0) }
     window.addEventListener('hashchange', handleHash)
     return () => window.removeEventListener('hashchange', handleHash)
   }, [])
-  useEffect(() => { document.documentElement.dataset.theme = theme }, [theme])
+  useEffect(() => {
+    if (!menuOpen) return
+    const onKey = (event: KeyboardEvent) => { if (event.key === 'Escape') setMenuOpen(false) }
+    const previous = document.body.style.overflow
+    document.addEventListener('keydown', onKey)
+    document.body.style.overflow = 'hidden'
+    return () => { document.removeEventListener('keydown', onKey); document.body.style.overflow = previous }
+  }, [menuOpen])
   useEffect(() => {
     const controller = new AbortController()
     Promise.all([
@@ -182,23 +200,38 @@ export default function App() {
   const results = visibleJobs.filter(j => inPage(j, page, marks[j.id] ?? {}) && filtered(j, f, marks[j.id] ?? {}))
     .sort((a,b) => (sortOrder[f.sort] ?? sortOrder.relevance)(a,b) || a.title.localeCompare(b.title))
   const options = (pick: (job: Opportunity) => string[]) => [...new Set(visibleJobs.flatMap(pick))].sort((a, b) => a.localeCompare(b))
-  const active = Object.entries(f).some(([key, value]) => value !== defaults[key as keyof Filters])
+  const activeCount = Object.entries(f).filter(([key, value]) => value !== defaults[key as keyof Filters]).length
+  const active = activeCount > 0
   const pageJobs = visibleJobs.filter(j => inPage(j, page, marks[j.id] ?? {}) && !marks[j.id]?.hidden)
   const typeCounts = Object.fromEntries(Object.keys(types).map(type => [type, pageJobs.filter(j => j.opportunity_type === type).length]))
   const errorCount = sources.filter(s => s.status === 'error').length
   const update = <K extends keyof Filters>(key: K, value: Filters[K]) => { setFilters({...f, [key]: value}); setLimit(24) }
   const title = pages.find(p => p.id === page)?.label
-  return <div className="shell">
-    <a className="skip" href="#main" onClick={event => {event.preventDefault(); document.getElementById("main")?.focus()}}>Skip to content</a>
-    <aside className="sidebar">
-      <a href="#dashboard" className="brand"><span className="brand-icon"><Compass size={25} /></span><span>Opportunity<span className="brand-accent">Finder</span><small>AI OPPORTUNITY FINDER</small></span></a>
-      <nav aria-label="Main navigation">{pages.map(({id,label,icon: Icon}) => <a href={'#' + id}
-        key={id} className={page === id ? 'selected' : ''} aria-current={page === id ? 'page' : undefined}><Icon size={18} />{label}</a>)}</nav>
-      <div className="sidebar-foot"><span className="status-dot" /><span>Personal workspace</span></div>
-    </aside>
+  return <div className="app">
+    <a className="skip" href="#main" onClick={event => {event.preventDefault(); setMenuOpen(false); document.getElementById("main")?.focus()}}>Skip to content</a>
+    <header className="topbar">
+      <div className="topbar-left">
+        <button className="icon-button menu-toggle" type="button" aria-label={menuOpen ? 'Close menu' : 'Open menu'}
+          aria-controls="nav-menu" aria-expanded={menuOpen} onClick={() => setMenuOpen(!menuOpen)}>
+          {menuOpen ? <X size={21} /> : <Menu size={21} />}
+        </button>
+        <a href="#dashboard" className="brand" onClick={() => setMenuOpen(false)}>
+          <span className="brand-icon"><Compass size={23} /></span>
+          <span>Opportunity<span className="brand-accent">Finder</span><small>AI OPPORTUNITY FINDER</small></span>
+        </a>
+      </div>
+      <div className="topbar-right">
+        <div className="breadcrumb">Workspace <ChevronRight size={14} /> <strong>{title}</strong></div>
+      </div>
+    </header>
+    {menuOpen && <div className="backdrop" onClick={() => setMenuOpen(false)} aria-hidden="true" />}
+    <nav id="nav-menu" className={'nav-menu' + (menuOpen ? ' open' : '')} aria-label="Main navigation">
+      {pages.map(({id,label,icon: Icon}) => <a href={'#' + id}
+        key={id} className={page === id ? 'selected' : ''} aria-current={page === id ? 'page' : undefined}
+        onClick={() => setMenuOpen(false)}><Icon size={18} />{label}</a>)}
+      <div className="menu-foot"><span className="status-dot" /><span>Personal workspace</span></div>
+    </nav>
     <main id="main" tabIndex={-1}>
-      <header className="topbar"><div className="breadcrumb">Workspace <ChevronRight size={14} /> <strong>{title}</strong></div>
-        <button className="icon-button theme" type="button" onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')} aria-label={'Switch to ' + (theme === 'dark' ? 'light' : 'dark') + ' theme'}>{theme === 'dark' ? <Sun size={19} /> : <Moon size={19} />}</button></header>
       <div className="content">
         <div className="heading"><div><h1>{page === 'dashboard' ? 'Opportunity dashboard' : title}</h1>
           <p>{page === 'dashboard' ? 'Discover roles in AI, data, software and research.' : page === 'sources' ? 'Collection health and links to original search pages.' : 'Search and organize relevant opportunities.'}</p></div>
@@ -217,7 +250,7 @@ export default function App() {
             <select className="type-select" aria-label="Opportunity type" value={f.type} onChange={e => update('type', e.target.value)}>
               <option value="">All types ({pageJobs.length})</option>{Object.entries(types).map(([type, label]) => <option key={type} value={type}>{label} ({typeCounts[type]})</option>)}
             </select>
-            <button type="button" className="button" aria-controls="filters" aria-expanded={expanded} onClick={() => setExpanded(!expanded)}><SlidersHorizontal size={17} /> Filters</button>
+            <button type="button" className="button" aria-controls="filters" aria-expanded={expanded} onClick={() => setExpanded(!expanded)}><SlidersHorizontal size={17} /> Filters{activeCount > 0 && <span className="filter-count" aria-label={activeCount + ' active filters'}>{activeCount}</span>}</button>
             <select aria-label="Sort by" value={f.sort} onChange={e => update('sort', e.target.value)}>
               <option value="priority">Preferred countries</option><option value="relevance">Most relevant</option><option value="newest">Newest published</option><option value="discovered">Recently discovered</option><option value="deadline">Closest deadline</option><option value="title">Alphabetical</option>
             </select>{active && <button type="button" className="clear" onClick={() => {setFilters(defaults); setLimit(24)}}>Clear filters</button>}</div>
