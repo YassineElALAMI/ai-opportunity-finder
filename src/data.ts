@@ -21,9 +21,9 @@ export function useStored<T>(key: string, fallback: T) {
     try { const current = localStorage.getItem(name); return current ? JSON.parse(current) as T : fallback }
     catch { return fallback }
   })
-  function set(value: T) {
-    change(value)
-    try { localStorage.setItem(name, JSON.stringify(value)) } catch { /* Preference remains available for this session. */ }
+  function set(valueOrUpdater: T | ((prev: T) => T)) {
+    change(valueOrUpdater)
+    try { const resolved = typeof valueOrUpdater === 'function' ? (valueOrUpdater as (prev: T) => T)(value) : valueOrUpdater; localStorage.setItem(name, JSON.stringify(resolved)) } catch { /* Preference remains available for this session. */ }
   }
   return [value, set] as const
 }

@@ -20,23 +20,30 @@ const pages = [
 type Page = typeof pages[number]['id']
 type Mark = 'saved' | 'viewed' | 'applied' | 'hidden'
 type Marks = Partial<Record<Mark, boolean>>
+const oneMonthAgo = () => {
+  const d = new Date()
+  d.setMonth(d.getMonth() - 1)
+  return d.toISOString().split('T')[0]
+}
+
 const defaults = {
-  query: '', country: '', source: '', category: '', keyword: '', type: '', published: '', deadline: '',
+  query: '', country: '', source: '', category: '', keyword: '', type: '', published: oneMonthAgo(), deadline: '',
   remote: false, worldwide: false, phd: false, funded: false, visa: false, junior: false, fresh: false,
-  hidden: false, sort: 'priority', no_senior: false, no_internship: false,
+  hidden: false, sort: 'priority', senior: false, pfe: false,
 }
 type Filters = typeof defaults
 const boolFilters = [
   ['remote', 'Remote only'], ['worldwide', 'Worldwide remote'], ['phd', 'PhD only'], ['funded', 'Funded PhD'],
-  ['visa', 'Visa sponsorship'], ['junior', 'Junior roles'], ['no_senior', 'No senior roles'],
-  ['no_internship', 'No internships / PFE'], ['fresh', 'New in 24 hours'], ['hidden', 'Include hidden'],
+  ['visa', 'Visa sponsorship'], ['junior', 'Junior roles'], ['senior', 'Senior roles'],
+  ['pfe', 'PFE roles'], ['fresh', 'New in 24 hours'], ['hidden', 'Include hidden'],
 ] as const
 const types: Record<string, string> = {job: 'Job', research: 'Research', phd: 'PhD', freelance: 'Freelance', internship: 'Internship'}
 const countryPriority = ['Morocco', 'France', 'Germany', 'Canada', 'Netherlands', 'Belgium', 'Switzerland',
   'Luxembourg', 'United Kingdom', 'Ireland', 'Sweden', 'Norway', 'Denmark', 'Finland', 'Austria',
   'Spain', 'Italy', 'Portugal', 'Poland', 'Czechia', 'Qatar', 'United Arab Emirates']
 const priority = (country: string | null) => {
-  const rank = countryPriority.indexOf(country ?? '')
+  if (!country) return countryPriority.length
+  const rank = countryPriority.findIndex(c => c.toLowerCase() === country.toLowerCase())
   return rank < 0 ? countryPriority.length : rank
 }
 const sortOrder: Record<string, (a: Opportunity, b: Opportunity) => number> = {
@@ -84,8 +91,8 @@ function filtered(job: Opportunity, f: Filters, marks: Marks) {
     && (!f.funded || (job.opportunity_type === 'phd' && job.funding_status === 'funded'))
     && (!f.visa || job.visa_sponsorship)
     && (!f.junior || job.experience_level === 'junior' || job.experience_level === null)
-    && (!f.no_senior || (job.experience_level !== 'senior' && !seniorTitle(job.title)))
-    && (!f.no_internship || (job.opportunity_type !== 'internship' && !isPFE(job.title, job.description_snippet)))
+    && (f.senior || (job.experience_level !== 'senior' && !seniorTitle(job.title)))
+    && (f.pfe || (job.opportunity_type !== 'internship' && !isPFE(job.title, job.description_snippet)))
     && (!f.fresh || ageIsNew(job))
 }
 
@@ -180,7 +187,7 @@ export default function App() {
       if (!Array.isArray(jobs) || !Array.isArray(archive) || !Array.isArray(sources)) throw new Error('Invalid dashboard data')
       const today = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Africa/Casablanca' }).format(new Date())
       setJobs(jobs.filter(job => !job.deadline || job.deadline >= today))
-      setArchived([...archive, ...jobs.filter(job => job.source_id !== "himalayas" && job.deadline && job.deadline < today).map(job => ({...job, status: 'expired'}))])
+      setArchived([...archive, ...jobs.filter(job => job.deadline && job.deadline < today).map(job => ({...job, status: 'expired'}))])
       setSources(sources); setLastUpdate(update.last_success); setSeedDate(update.seed_verified_at ?? null); setStatus('ready')
     }).catch(() => { if (!controller.signal.aborted) setStatus('error') })
     return () => controller.abort()
@@ -208,7 +215,6 @@ export default function App() {
   const update = <K extends keyof Filters>(key: K, value: Filters[K]) => { setFilters({...f, [key]: value}); setLimit(24) }
   const title = pages.find(p => p.id === page)?.label
   return <div className="app">
-    <a className="skip" href="#main" onClick={event => {event.preventDefault(); setMenuOpen(false); document.getElementById("main")?.focus()}}>Skip to content</a>
     <header className="topbar">
       <div className="topbar-left">
         <button className="icon-button menu-toggle" type="button" aria-label={menuOpen ? 'Close menu' : 'Open menu'}
@@ -250,10 +256,10 @@ export default function App() {
             <select className="type-select" aria-label="Opportunity type" value={f.type} onChange={e => update('type', e.target.value)}>
               <option value="">All types ({pageJobs.length})</option>{Object.entries(types).map(([type, label]) => <option key={type} value={type}>{label} ({typeCounts[type]})</option>)}
             </select>
-            <button type="button" className="button" aria-controls="filters" aria-expanded={expanded} onClick={() => setExpanded(!expanded)}><SlidersHorizontal size={17} /> Filters{activeCount > 0 && <span className="filter-count" aria-label={activeCount + ' active filters'}>{activeCount}</span>}</button>
+            <button type="button" className={`filter-button${active ? ' active' : ''}`} aria-controls="filters" aria-expanded={expanded} onClick={() => setExpanded(!expanded)}><SlidersHorizontal size={17} /> Filters{activeCount > 0 && <span className="filter-count" aria-label={activeCount + ' active filters'}>{activeCount}</span>}</button>
             <select aria-label="Sort by" value={f.sort} onChange={e => update('sort', e.target.value)}>
               <option value="priority">Preferred countries</option><option value="relevance">Most relevant</option><option value="newest">Newest published</option><option value="discovered">Recently discovered</option><option value="deadline">Closest deadline</option><option value="title">Alphabetical</option>
-            </select>{active && <button type="button" className="clear" onClick={() => {setFilters(defaults); setLimit(24)}}>Clear filters</button>}</div>
+            </select>{active && <button type="button" className="clear-button" onClick={() => {setFilters(defaults); setLimit(24)}}>Clear filters</button>}</div>
           {(page !== 'all' && page !== 'dashboard' || active) && <div className="scope-note">Showing {results.length} of {visibleJobs.length} opportunities{page !== 'all' && page !== 'dashboard' ? ` in ${title}` : ''}{active ? ' with filters applied' : ''}. <a href="#all" onClick={() => setFilters(defaults)}>View all</a>{active && <button type="button" onClick={() => setFilters(defaults)}>Clear filters</button>}</div>}
           {expanded && <section id="filters" className="filters" aria-label="Opportunity filters">
             <div className="filter-selects">
@@ -266,12 +272,12 @@ export default function App() {
             <div className="toggles">{boolFilters.map(([key,label]) => <label key={key}><input type="checkbox" checked={f[key]} onChange={e => update(key, e.target.checked)} />{label}</label>)}</div>
           </section>}
           {results.length ? <><div className="card-grid">{results.slice(0, limit).map(job => <Card key={job.id} job={job} marks={marks[job.id] ?? {}}
-            mark={(name, value) => setMarks({...marks, [job.id]: {...marks[job.id], [name]: value}})}
+            mark={(name, value) => setMarks(m => ({...m, [job.id]: {...(m[job.id] ?? {}), [name]: value}}))}
             keyword={value => {update('keyword', value); setExpanded(true)}} />)}</div>
-            {limit < results.length && <button type="button" className="button more" onClick={() => setLimit(limit + 24)}>Load more opportunities</button>}</> :
+            {limit < results.length && <button type="button" className="more" onClick={() => setLimit(limit + 24)}>Load more opportunities</button>}</> :
             <div className="empty"><div className="empty-icon"><Search size={25} /></div><h3>{page === 'saved' && !active ? 'No saved opportunities' : jobs.length && active ? 'No matching opportunities' : 'No opportunities available yet'}</h3>
               <p>{page === 'saved' && !active ? 'Use the bookmark button on any offer to save it here.' : active && jobs.length ? 'Clear filters or try a different search.' : 'Explore the original search pages while automatic collection is unavailable.'}</p>
-              {active && jobs.length ? <button type="button" className="button" onClick={() => setFilters(defaults)}>Clear filters</button> : <a className="offer-link" href={page === 'saved' ? '#all' : '#sources'}>{page === 'saved' ? 'Browse opportunities' : 'Browse sources'} <ArrowUpRight size={16} /></a>}</div>}
+              {active && jobs.length ? <button type="button" className="clear-button" onClick={() => setFilters(defaults)}>Clear filters</button> : <a className="offer-link" href={page === 'saved' ? '#all' : '#sources'}>{page === 'saved' ? 'Browse opportunities' : 'Browse sources'} <ArrowUpRight size={16} /></a>}</div>}
         </>)}
       </div>
     </main>

@@ -168,8 +168,8 @@ def normalize(raw, source, matcher, countries, settings, now):
     location = plain(raw.get("location"))
     text = " ".join((title, location, description))
     country = country_name(raw.get("country") or source.get("country"), location, countries)
-    phd = has(title, "phd", "ph.d", "doctorant", "doctoral", "doktorand", "doctorat", "thèse", "studentship", "doktorand")
-    research = has(title, "research assistant", "research associate", "wissenschaftlicher mitarbeiter",
+    phd = has(text, "phd", "ph.d", "doctorant", "doctoral", "doktorand", "doctorat", "thèse", "studentship", "doktorand")
+    research = has(text, "research assistant", "research associate", "wissenschaftlicher mitarbeiter",
                    "postdoc", "postdoctoral", "research fellow", "chercheur")
     kind = ("phd" if phd else "research" if research or source["type"] == "academic"
             else "freelance" if source["type"] == "freelance projects"
@@ -196,8 +196,9 @@ def normalize(raw, source, matcher, countries, settings, now):
                                         "we offer relocation assistance", "relocation support is provided"),
                                  ("no relocation assistance", "relocation assistance is not available",
                                   "relocation assistance is not provided"))
-    funded = explicit_status(text, ("fully funded", "funded phd", "thèse financée", "phd studentship", "paid doctoral employment"),
-                             ("self funded", "unfunded"))
+    funded = explicit_status(text, ("fully funded", "funded phd", "thèse financée", "phd studentship", "paid doctoral employment",
+                                     "finansierad", "finanziert", "financé", "rémunéré", "bourse", "Vollstipendium"),
+                             ("self funded", "unfunded", "non rémunéré", "unbezahlt", "obetald"))
     published = date_value(raw.get("published"))
     weight = settings["weights"]
     score = sum(weight["title" if in_title else "description"] for _, _, in_title in matches)
@@ -211,7 +212,7 @@ def normalize(raw, source, matcher, countries, settings, now):
     key = f"{source['id']}:{raw['origin_id']}" if raw.get("origin_id") else url
     return {
         "id": sha256(key.encode()).hexdigest()[:24], "title": title, "organization": plain(raw.get("organization")) or None,
-        "original_url": raw["url"] if source["id"] == "himalayas" else url, "source_id": source["id"], "source_name": source["name"], "source_url": source["homepage"],
+        "original_url": url, "source_id": source["id"], "source_name": source["name"], "source_url": source["homepage"],
         "country": country, "location": location or None, "opportunity_type": kind,
         "categories": sorted({category for category, _, _ in matches}),
         "matched_keywords": sorted({term for _, term, _ in matches}), "description_snippet": description[:250] or None,
@@ -307,14 +308,12 @@ def update_history(current, archived, incoming, complete, now, absence_runs):
                 job["misses"] = job.get("misses", 0) + 1
             updated[job["id"]] = job
     archive = {job["id"]: job for job in archived
-               if job["id"] not in updated and job["source_id"] != "himalayas"}
+               if job["id"] not in updated}
     active = []
     for job in updated.values():
         past_deadline = job["deadline"] and job["deadline"] < now.date().isoformat()
         missing = job.get("misses", 0) >= absence_runs
         if past_deadline or missing:
-            if job["source_id"] == "himalayas":
-                continue
             archive[job["id"]] = dict(job, status="expired", archived_at=seen_at,
                                       archive_reason="deadline" if past_deadline else "repeated_absence")
         else:

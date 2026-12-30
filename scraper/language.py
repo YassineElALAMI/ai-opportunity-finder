@@ -4,7 +4,7 @@ import re
 from langdetect import DetectorFactory, LangDetectException, detect
 
 DetectorFactory.seed = 0
-ALLOWED = {"ar", "fr", "en"}
+ALLOWED = {"ar", "de", "en", "fr", "sv"}
 ENGLISH_WORK = re.compile(
     r"\b(?:english (?:is (?:the )?(?:working|official) language|is sufficient|only)"
     r"|working language (?:is|:)?\s*english|work(?:ing)? in english"

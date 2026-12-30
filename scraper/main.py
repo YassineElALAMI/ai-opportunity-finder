@@ -173,8 +173,8 @@ def run(sources, settings, countries, keywords, source_ids):
         atomic_write(DATA / "jobs.json", current)
         atomic_write(DATA / "archived_jobs.json", archive)
         atomic_write(DATA / "last_update.json", {"last_success": now.isoformat()})
+        atomic_write(DATA / "stats.json", statistics(current, list(health.values()), now))
     atomic_write(DATA / "sources.json", list(health.values()))
-    atomic_write(DATA / "stats.json", statistics(current, list(health.values()), now))
     return successes > 0
 
 

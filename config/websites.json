@@ -40,18 +40,28 @@
     "name": "EURAXESS",
     "homepage": "https://euraxess.ec.europa.eu/jobs",
     "search_url": "https://euraxess.ec.europa.eu/jobs/search",
-    "collection_url": null,
+    "collection_url": "https://euraxess.ec.europa.eu/jobs/search",
     "type": "jobs",
     "country": null,
-    "method": "manual",
-    "enabled": false,
+    "method": "html",
+    "enabled": true,
     "pagination": {
       "max_pages": 1,
       "page_size": 100
     },
     "rate_limit_seconds": 1,
-    "selectors": {},
-    "coverage": "Browse manually. No automated integration verified."
+    "selectors": {
+      "card": "article.ecl-content-item",
+      "link": "h3.ecl-content-block__title a",
+      "title": "h3.ecl-content-block__title a",
+      "organization": "li.ecl-content-block__primary-meta-item",
+      "location": ".id-Work-Locations .ecl-text-standard",
+      "description": ".ecl-content-block__description",
+      "deadline": ".id-Application-Deadline time",
+      "published": "li.ecl-content-block__primary-meta-item:nth-of-type(2)",
+      "next": ".ecl-pagination__item--next a"
+    },
+    "coverage": "HTML listing of EURAXESS research jobs (article.ecl-content-item cards); paginated via ?page=N and a 'Next' link; robots.txt allows /jobs/search?page=."
   },
   {
     "id": "eures",
@@ -166,18 +176,18 @@
     "name": "CERN Careers",
     "homepage": "https://careers.cern/",
     "search_url": "https://careers.cern/jobs/",
-    "collection_url": "https://api.smartrecruiters.com/v1/companies/CERN/postings",
+    "collection_url": "https://careers.cern/jobs/feed/",
     "type": "jobs",
     "country": null,
-    "method": "smartrecruiters",
-    "enabled": false,
+    "method": "rss",
+    "enabled": true,
     "pagination": {
-      "max_pages": 6,
-      "page_size": 100
+      "max_pages": 1,
+      "page_size": 30
     },
     "rate_limit_seconds": 1,
     "selectors": {},
-    "coverage": "Manual search: SmartRecruiters API is disallowed by robots.txt."
+    "coverage": "RSS feed of CERN job offers (careers.cern/jobs/feed/); robots.txt allows /feed/. Replaces SmartRecruiters API which is disallowed by robots.txt."
   },
   {
     "id": "daad-phdgermany",
@@ -1565,7 +1575,7 @@
     "pagination": {"max_pages": 1, "page_size": 30},
     "rate_limit_seconds": 1,
     "selectors": {},
-    "coverage": "Public RSS feed of recent Moroccan job articles; individual article links."
+    "coverage": "Public RSS feed of recent Moroccan job articles; robots.txt allows /feed/."
   },
   {
     "id": "jawb-ma",

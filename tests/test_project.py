@@ -26,7 +26,8 @@ class ProcessingTests(unittest.TestCase):
         self.assertTrue(language_allowed("Machine Learning Engineer", "Build and deploy reliable language models for customers."))
         self.assertTrue(language_allowed("Ingénieur données", "Développer des pipelines de données pour une équipe de recherche."))
         self.assertTrue(language_allowed("مهندس تعلم الآلة", "نبحث عن مهندس لتطوير نماذج التعلم الآلي وتحليل البيانات."))
-        self.assertFalse(language_allowed("Softwareentwickler", "Wir suchen erfahrene Entwickler für unser Team in Berlin und erwarten sehr gute Deutschkenntnisse."))
+        self.assertTrue(language_allowed("Softwareentwickler", "Wir suchen erfahrene Entwickler für unser Team in Berlin und erwarten sehr gute Deutschkenntnisse."))
+        self.assertFalse(language_allowed("Ingegnere del software", "Cerchiamo sviluppatori esperti per il nostro team a Milano e richiediamo ottima conoscenza dell'italiano."))
         self.assertTrue(language_allowed("Softwareentwickler", "Wir suchen erfahrene Entwickler. English is the working language of our team."))
 
     def test_only_technical_opportunities_match(self):
