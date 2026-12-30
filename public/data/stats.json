@@ -1,11 +1,11 @@
 {
-  "total": 3977,
-  "new": 272,
-  "remote": 3090,
-  "phd": 0,
+  "total": 4103,
+  "new": 321,
+  "remote": 3187,
+  "phd": 82,
   "morocco": 14,
-  "international": 2810,
+  "international": 2517,
   "freelance": 0,
-  "sources": 8,
-  "errors": 3
+  "sources": 9,
+  "errors": 4
 }
