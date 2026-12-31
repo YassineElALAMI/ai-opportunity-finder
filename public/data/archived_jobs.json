@@ -1,5 +1,41 @@
 [
   {
+    "id": "02da8370fad5ac4ee21fea86",
+    "title": "Data Mining Ideation Specialist",
+    "organization": "MedReview Inc.",
+    "original_url": "https://himalayas.app/companies/medreview-inc/jobs/data-mining-ideation-specialist?utm_source=api",
+    "source_id": "himalayas",
+    "source_name": "Himalayas",
+    "source_url": "https://himalayas.app/",
+    "country": "United States",
+    "location": "United States",
+    "opportunity_type": "job",
+    "categories": [
+      "Data Science and Big Data"
+    ],
+    "matched_keywords": [
+      "Data Mining"
+    ],
+    "description_snippet": "Position Summary At MedReview, our mission is to bring accuracy, accountability, and clinical excellence to healthcare. As a leader in payment integrity solutions, we provide DRG Validation, Cost Outlier, Readmission Review, and Payment Integrity ser",
+    "published_at": "2026-12-20",
+    "deadline": "2026-12-30",
+    "first_seen_at": "2026-12-20T21:48:51.800005+00:00",
+    "last_seen_at": "2026-12-20T21:48:51.800005+00:00",
+    "remote": true,
+    "remote_eligibility": "restricted",
+    "visa_sponsorship": null,
+    "relocation_assistance": null,
+    "experience_level": null,
+    "funding_status": null,
+    "salary": "90000–110000",
+    "currency": "USD",
+    "relevance_score": 31,
+    "status": "expired",
+    "misses": 0,
+    "archived_at": "2026-12-31T06:57:35.594432+00:00",
+    "archive_reason": "deadline"
+  },
+  {
     "id": "e4bea2187b36a1f8c8f317be",
     "title": "Accounting Analytics & BI Engineer",
     "organization": "Anthropic",
