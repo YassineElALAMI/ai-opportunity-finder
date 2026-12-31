@@ -423,6 +423,43 @@
     "archive_reason": "repeated_absence"
   },
   {
+    "id": "c2d488e9478753fb15068462",
+    "title": "Research Platform Engineer",
+    "organization": "Mistral AI",
+    "original_url": "https://jobs.ashbyhq.com/mistral.ai/5d444fcb-4101-44a7-9996-45819443d640",
+    "source_id": "mistral-ai",
+    "source_name": "Mistral AI",
+    "source_url": "https://mistral.ai/",
+    "country": "France",
+    "location": "Paris",
+    "opportunity_type": "job",
+    "categories": [
+      "Software Development"
+    ],
+    "matched_keywords": [
+      "Platform Engineer",
+      "SRE"
+    ],
+    "description_snippet": "ABOUT MISTRAL Mistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, ",
+    "published_at": "2026-07-10",
+    "deadline": null,
+    "first_seen_at": "2026-12-17T15:55:25.597251+00:00",
+    "last_seen_at": "2026-12-30T06:55:13.831659+00:00",
+    "remote": false,
+    "remote_eligibility": null,
+    "visa_sponsorship": null,
+    "relocation_assistance": null,
+    "experience_level": null,
+    "funding_status": null,
+    "salary": null,
+    "currency": null,
+    "relevance_score": 28,
+    "status": "expired",
+    "misses": 3,
+    "archived_at": "2026-12-31T20:01:52.984593+00:00",
+    "archive_reason": "repeated_absence"
+  },
+  {
     "id": "c04464992277291fbfa76daf",
     "title": "Doktorand (licentiat) inom AI-driven hållbar samhällsplanering",
     "organization": "KTH Royal Institute of Technology",
@@ -1318,6 +1355,45 @@
     "status": "expired",
     "misses": 3,
     "archived_at": "2026-12-18T22:14:42.985708+00:00",
+    "archive_reason": "repeated_absence"
+  },
+  {
+    "id": "4cbc33ca10d5b8f6c24341d5",
+    "title": "Developer Relations Engineer",
+    "organization": "Mistral AI",
+    "original_url": "https://jobs.ashbyhq.com/mistral.ai/c1d29d94-c1d5-4168-92fd-a01cc176e471",
+    "source_id": "mistral-ai",
+    "source_name": "Mistral AI",
+    "source_url": "https://mistral.ai/",
+    "country": "United States",
+    "location": "San Francisco",
+    "opportunity_type": "job",
+    "categories": [
+      "Deep Learning",
+      "Machine Learning"
+    ],
+    "matched_keywords": [
+      "Machine Learning",
+      "PyTorch",
+      "Transformers"
+    ],
+    "description_snippet": "ABOUT MISTRAL Mistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, ",
+    "published_at": "2026-09-03",
+    "deadline": null,
+    "first_seen_at": "2026-12-17T15:55:25.597251+00:00",
+    "last_seen_at": "2026-12-30T06:55:13.831659+00:00",
+    "remote": false,
+    "remote_eligibility": null,
+    "visa_sponsorship": null,
+    "relocation_assistance": null,
+    "experience_level": null,
+    "funding_status": null,
+    "salary": null,
+    "currency": null,
+    "relevance_score": 18,
+    "status": "expired",
+    "misses": 3,
+    "archived_at": "2026-12-31T20:01:52.984593+00:00",
     "archive_reason": "repeated_absence"
   },
   {
